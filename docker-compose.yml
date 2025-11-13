@@ -1,0 +1,27 @@
+services:
+  db:
+    image: postgres:17
+    container_name: shippingapi-db
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: shippingdb
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  shippingapi:
+    build: .
+    container_name: shippingapi
+    depends_on:
+      - db
+    ports:
+      - "8080:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DefaultConnection=Host=db;Port=5432;Database=shippingdb;Username=postgres;Password=postgres
+
+volumes:
+  pgdata:

@@ -1,0 +1,613 @@
+{
+	"info": {
+		"_postman_id": "4a01a4f1-ee8d-4b37-9071-a37d9c85e261",
+		"name": "ShippingApi",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49978245"
+	},
+	"item": [
+		{
+			"name": "Courier",
+			"item": [
+				{
+					"name": "/Courier/GetRate",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/Courier/GetRate?courier=0&AccountNumber=nisi do commodo&OriginCountryCode=nisi do commodo&OriginCityName=nisi do commodo&DestinationCountryCode=nisi do commodo&DestinationCityName=nisi do commodo&Weight=2806828.6556182057&Length=2806828.6556182057&Width=2806828.6556182057&Height=2806828.6556182057&PlannedShippingDate=nisi do commodo&IsCustomsDeclarable=true&UnitOfMeasurement=nisi do commodo&OriginPostalCode=nisi do commodo&DestinationPostalCode=nisi do commodo&NextBusinessDay=true&StrictValidation=true&GetAllValueAddedServices=true&RequestEstimatedDeliveryDate=true&EstimatedDeliveryDateType=nisi do commodo",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"Courier",
+								"GetRate"
+							],
+							"query": [
+								{
+									"key": "courier",
+									"value": "0"
+								},
+								{
+									"key": "AccountNumber",
+									"value": "nisi do commodo"
+								},
+								{
+									"key": "OriginCountryCode",
+									"value": "nisi do commodo"
+								},
+								{
+									"key": "OriginCityName",
+									"value": "nisi do commodo"
+								},
+								{
+									"key": "DestinationCountryCode",
+									"value": "nisi do commodo"
+								},
+								{
+									"key": "DestinationCityName",
+									"value": "nisi do commodo"
+								},
+								{
+									"key": "Weight",
+									"value": "2806828.6556182057"
+								},
+								{
+									"key": "Length",
+									"value": "2806828.6556182057"
+								},
+								{
+									"key": "Width",
+									"value": "2806828.6556182057"
+								},
+								{
+									"key": "Height",
+									"value": "2806828.6556182057"
+								},
+								{
+									"key": "PlannedShippingDate",
+									"value": "nisi do commodo"
+								},
+								{
+									"key": "IsCustomsDeclarable",
+									"value": "true"
+								},
+								{
+									"key": "UnitOfMeasurement",
+									"value": "nisi do commodo"
+								},
+								{
+									"key": "OriginPostalCode",
+									"value": "nisi do commodo"
+								},
+								{
+									"key": "DestinationPostalCode",
+									"value": "nisi do commodo"
+								},
+								{
+									"key": "NextBusinessDay",
+									"value": "true"
+								},
+								{
+									"key": "StrictValidation",
+									"value": "true"
+								},
+								{
+									"key": "GetAllValueAddedServices",
+									"value": "true"
+								},
+								{
+									"key": "RequestEstimatedDeliveryDate",
+									"value": "true"
+								},
+								{
+									"key": "EstimatedDeliveryDateType",
+									"value": "nisi do commodo"
+								}
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/Courier/GetRate?courier=<integer>&AccountNumber=<string>&OriginCountryCode=<string>&OriginCityName=<string>&DestinationCountryCode=<string>&DestinationCityName=<string>&Weight=<double>&Length=<double>&Width=<double>&Height=<double>&PlannedShippingDate=<string>&IsCustomsDeclarable=<boolean>&UnitOfMeasurement=<string>&OriginPostalCode=<string>&DestinationPostalCode=<string>&NextBusinessDay=<boolean>&StrictValidation=<boolean>&GetAllValueAddedServices=<boolean>&RequestEstimatedDeliveryDate=<boolean>&EstimatedDeliveryDateType=<string>",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"Courier",
+										"GetRate"
+									],
+									"query": [
+										{
+											"key": "courier",
+											"value": "<integer>"
+										},
+										{
+											"key": "AccountNumber",
+											"value": "<string>"
+										},
+										{
+											"key": "OriginCountryCode",
+											"value": "<string>"
+										},
+										{
+											"key": "OriginCityName",
+											"value": "<string>"
+										},
+										{
+											"key": "DestinationCountryCode",
+											"value": "<string>"
+										},
+										{
+											"key": "DestinationCityName",
+											"value": "<string>"
+										},
+										{
+											"key": "Weight",
+											"value": "<double>"
+										},
+										{
+											"key": "Length",
+											"value": "<double>"
+										},
+										{
+											"key": "Width",
+											"value": "<double>"
+										},
+										{
+											"key": "Height",
+											"value": "<double>"
+										},
+										{
+											"key": "PlannedShippingDate",
+											"value": "<string>"
+										},
+										{
+											"key": "IsCustomsDeclarable",
+											"value": "<boolean>"
+										},
+										{
+											"key": "UnitOfMeasurement",
+											"value": "<string>"
+										},
+										{
+											"key": "OriginPostalCode",
+											"value": "<string>"
+										},
+										{
+											"key": "DestinationPostalCode",
+											"value": "<string>"
+										},
+										{
+											"key": "NextBusinessDay",
+											"value": "<boolean>"
+										},
+										{
+											"key": "StrictValidation",
+											"value": "<boolean>"
+										},
+										{
+											"key": "GetAllValueAddedServices",
+											"value": "<boolean>"
+										},
+										{
+											"key": "RequestEstimatedDeliveryDate",
+											"value": "<boolean>"
+										},
+										{
+											"key": "EstimatedDeliveryDateType",
+											"value": "<string>"
+										}
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						}
+					]
+				},
+				{
+					"name": "/Courier/TrackShipmentByAwb",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/Courier/TrackShipmentByAwb?courier=<integer>&awb=nisi do commodo",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"Courier",
+								"TrackShipmentByAwb"
+							],
+							"query": [
+								{
+									"key": "courier",
+									"value": "<integer>"
+								},
+								{
+									"key": "awb",
+									"value": "nisi do commodo"
+								}
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/Courier/TrackShipmentByAwb?courier=<integer>&awb=<string>",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"Courier",
+										"TrackShipmentByAwb"
+									],
+									"query": [
+										{
+											"key": "courier",
+											"value": "<integer>"
+										},
+										{
+											"key": "awb",
+											"value": "<string>"
+										}
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						}
+					]
+				},
+				{
+					"name": "/Courier/TrackAWB",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"AwbNumber\": \"ad dolore irure\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/Courier/TrackAWB?courier=<integer>",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"Courier",
+								"TrackAWB"
+							],
+							"query": [
+								{
+									"key": "courier",
+									"value": "<integer>"
+								}
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"AwbNumber\": \"<string>\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/Courier/TrackAWB?courier=<integer>",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"Courier",
+										"TrackAWB"
+									],
+									"query": [
+										{
+											"key": "courier",
+											"value": "<integer>"
+										}
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						}
+					]
+				},
+				{
+					"name": "/Courier/CreatePickup",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"plannedPickupDateAndTime\": \"2004-06-04T07:22:02.272Z\",\n  \"closeTime\": \"1967-10-05T23:58:54.239Z\",\n  \"accounts\": [\n    {\n      \"number\": \"proident d\",\n      \"typeCode\": \"cillum commodo nisi\"\n    },\n    {\n      \"number\": \"in eu\",\n      \"typeCode\": \"consequat laboris id aute\"\n    }\n  ],\n  \"pickupDetails\": {\n    \"postalAddress\": {\n      \"countryCode\": \"irure\",\n      \"postalCode\": \"quis\",\n      \"cityName\": \"cillum nostrud\",\n      \"addressLine1\": \"nisi Duis non\"\n    },\n    \"contactInformation\": {\n      \"personName\": \"Excepteur irure sed commodo laboris\",\n      \"phoneNumber\": \"in\",\n      \"emailAddress\": \"incididunt consequat culpa\"\n    }\n  },\n  \"shipmentDetails\": [\n    {\n      \"shipmentTrackingNumber\": \"veniam et occaecat id laboris\",\n      \"weight\": 55302692.93600649,\n      \"pieces\": 31774886\n    },\n    {\n      \"shipmentTrackingNumber\": \"consectetur cupidatat nisi elit\",\n      \"weight\": -76668805.29951787,\n      \"pieces\": -54685726\n    }\n  ]\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/Courier/CreatePickup?courier=<integer>",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"Courier",
+								"CreatePickup"
+							],
+							"query": [
+								{
+									"key": "courier",
+									"value": "<integer>"
+								}
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"plannedPickupDateAndTime\": \"<dateTime>\",\n  \"closeTime\": \"<dateTime>\",\n  \"accounts\": [\n    {\n      \"number\": \"<string>\",\n      \"typeCode\": \"<string>\"\n    },\n    {\n      \"number\": \"<string>\",\n      \"typeCode\": \"<string>\"\n    }\n  ],\n  \"pickupDetails\": {\n    \"postalAddress\": {\n      \"countryCode\": \"<string>\",\n      \"postalCode\": \"<string>\",\n      \"cityName\": \"<string>\",\n      \"addressLine1\": \"<string>\"\n    },\n    \"contactInformation\": {\n      \"personName\": \"<string>\",\n      \"phoneNumber\": \"<string>\",\n      \"emailAddress\": \"<string>\"\n    }\n  },\n  \"shipmentDetails\": [\n    {\n      \"shipmentTrackingNumber\": \"<string>\",\n      \"weight\": \"<double>\",\n      \"pieces\": \"<integer>\"\n    },\n    {\n      \"shipmentTrackingNumber\": \"<string>\",\n      \"weight\": \"<double>\",\n      \"pieces\": \"<integer>\"\n    }\n  ]\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/Courier/CreatePickup?courier=<integer>",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"Courier",
+										"CreatePickup"
+									],
+									"query": [
+										{
+											"key": "courier",
+											"value": "<integer>"
+										}
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						}
+					]
+				},
+				{
+					"name": "/Courier/CreateShipping",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"plannedShippingDateAndTime\": \"1953-05-07T17:39:35.989Z\",\n  \"pickup\": {\n    \"isRequested\": false\n  },\n  \"productCode\": \"i\",\n  \"accounts\": [\n    {\n      \"number\": \"<string>\",\n      \"typeCode\": \"<string>\"\n    },\n    {\n      \"number\": \"<string>\",\n      \"typeCode\": \"<string>\"\n    }\n  ],\n  \"customerDetails\": {\n    \"shipperDetails\": {\n      \"postalAddress\": {\n        \"countryCode\": \"<string>\",\n        \"postalCode\": \"<string>\",\n        \"cityName\": \"<string>\",\n        \"addressLine1\": \"<string>\"\n      },\n      \"contactInformation\": {\n        \"personName\": \"<string>\",\n        \"phoneNumber\": \"<string>\",\n        \"emailAddress\": \"<string>\"\n      }\n    },\n    \"receiverDetails\": {\n      \"postalAddress\": {\n        \"countryCode\": \"<string>\",\n        \"postalCode\": \"<string>\",\n        \"cityName\": \"<string>\",\n        \"addressLine1\": \"<string>\"\n      },\n      \"contactInformation\": {\n        \"personName\": \"<string>\",\n        \"phoneNumber\": \"<string>\",\n        \"emailAddress\": \"<string>\"\n      }\n    }\n  },\n  \"content\": {\n    \"packages\": [\n      {\n        \"weight\": -81544013.2158046,\n        \"dimensions\": {\n          \"length\": -38565366.97323811,\n          \"width\": 89119067.02354187,\n          \"height\": 86322813.64266315\n        }\n      },\n      {\n        \"weight\": 62544095.357419044,\n        \"dimensions\": {\n          \"length\": -47762638.92433454,\n          \"width\": -82699776.47533225,\n          \"height\": 43522162.177710295\n        }\n      }\n    ],\n    \"isCustomsDeclarable\": false,\n    \"description\": \"voluptate elit aliquip\",\n    \"incoterm\": \"tempor pariatur\",\n    \"unitOfMeasurement\": \"Lorem velit in enim quis\"\n  }\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/Courier/CreateShipping?courier=<integer>",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"Courier",
+								"CreateShipping"
+							],
+							"query": [
+								{
+									"key": "courier",
+									"value": "<integer>"
+								}
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"plannedShippingDateAndTime\": \"<dateTime>\",\n  \"pickup\": {\n    \"isRequested\": \"<boolean>\"\n  },\n  \"productCode\": \"<string>\",\n  \"accounts\": [\n    {\n      \"number\": \"<string>\",\n      \"typeCode\": \"<string>\"\n    },\n    {\n      \"number\": \"<string>\",\n      \"typeCode\": \"<string>\"\n    }\n  ],\n  \"customerDetails\": {\n    \"shipperDetails\": {\n      \"postalAddress\": {\n        \"countryCode\": \"<string>\",\n        \"postalCode\": \"<string>\",\n        \"cityName\": \"<string>\",\n        \"addressLine1\": \"<string>\"\n      },\n      \"contactInformation\": {\n        \"personName\": \"<string>\",\n        \"phoneNumber\": \"<string>\",\n        \"emailAddress\": \"<string>\"\n      }\n    },\n    \"receiverDetails\": {\n      \"postalAddress\": {\n        \"countryCode\": \"<string>\",\n        \"postalCode\": \"<string>\",\n        \"cityName\": \"<string>\",\n        \"addressLine1\": \"<string>\"\n      },\n      \"contactInformation\": {\n        \"personName\": \"<string>\",\n        \"phoneNumber\": \"<string>\",\n        \"emailAddress\": \"<string>\"\n      }\n    }\n  },\n  \"content\": {\n    \"packages\": [\n      {\n        \"weight\": \"<double>\",\n        \"dimensions\": {\n          \"length\": \"<double>\",\n          \"width\": \"<double>\",\n          \"height\": \"<double>\"\n        }\n      },\n      {\n        \"weight\": \"<double>\",\n        \"dimensions\": {\n          \"length\": \"<double>\",\n          \"width\": \"<double>\",\n          \"height\": \"<double>\"\n        }\n      }\n    ],\n    \"isCustomsDeclarable\": \"<boolean>\",\n    \"description\": \"<string>\",\n    \"incoterm\": \"<string>\",\n    \"unitOfMeasurement\": \"<string>\"\n  }\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/Courier/CreateShipping?courier=<integer>",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"Courier",
+										"CreateShipping"
+									],
+									"query": [
+										{
+											"key": "courier",
+											"value": "<integer>"
+										}
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						}
+					]
+				},
+				{
+					"name": "/Courier/GetShippingLabel",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/Courier/GetShippingLabel?courier=<integer>&awb=nisi do commodo",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"Courier",
+								"GetShippingLabel"
+							],
+							"query": [
+								{
+									"key": "courier",
+									"value": "<integer>"
+								},
+								{
+									"key": "awb",
+									"value": "nisi do commodo"
+								}
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/Courier/GetShippingLabel?courier=<integer>&awb=<string>",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"Courier",
+										"GetShippingLabel"
+									],
+									"query": [
+										{
+											"key": "courier",
+											"value": "<integer>"
+										},
+										{
+											"key": "awb",
+											"value": "<string>"
+										}
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						}
+					]
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "/",
+			"type": "string"
+		}
+	]
+}
